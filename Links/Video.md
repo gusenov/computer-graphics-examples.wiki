@@ -21,3 +21,4 @@
 - LinkedIn / 80 Level / [Adobe has doubled down on its AI initiative, announcing an upcoming integration of generative AI-powered features to Premiere Pro.](https://www.linkedin.com/posts/80-lv_adobe-premierepro-ai-activity-7185832673473355776-msDz/)
 - РБК Тренды / [10 видео, сгенерированных с помощью ИИ: от видеоарта до трейлеров](https://trends.rbc.ru/trends/industry/66e1544a9a794740a7fa7e48)  *07.01.2025*
 - 3ДНьюс / [ИИ-приложение Google Gemini научилось анализировать видео, но не везде](https://3dnews.ru/1124588/prilogenie-google-gemini-nauchilos-analizirovat-video-no-ne-vezde)  *18.06.2025*
+- [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)  *World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.*
