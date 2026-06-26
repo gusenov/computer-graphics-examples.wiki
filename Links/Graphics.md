@@ -24,6 +24,8 @@
 - [DataCarpentry.org](https://datacarpentry.org/) / Lessons / [Image processing](https://datacarpentry.org/lessons/#image-processing)
 - [Free & Open Source Alternative to Adobe](https://www.linkedin.com/posts/muzahidmaruf_you-dont-need-adobe-to-create-like-a-pro-activity-7375091382262276096-yKGz/) by *Muzahid Maruf*
 - [Understanding PBR Texture Maps](https://www.linkedin.com/posts/muzahidmaruf_understanding-texture-maps-doesnt-have-to-activity-7377990475594731520-tyCU) by *Muzahid Maruf*
+- Хабр
+   - [Единая теория всего… в 3D графике? Разбираем алгебру Клиффорда как универсальный язык геометрии. Rev 1](https://habr.com/ru/articles/962800/)
 
 # Pixar
 
