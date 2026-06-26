@@ -27,6 +27,9 @@
 - Хабр
    - [Единая теория всего… в 3D графике? Разбираем алгебру Клиффорда как универсальный язык геометрии. Rev 1](https://habr.com/ru/articles/962800/)
    - [Почему мы до сих пор неправильно пишем физические движки и 3D-графику](https://habr.com/ru/companies/timeweb/articles/1036176/)
+- YouTube
+   - [@Tsoding](https://www.youtube.com/@Tsoding) / [One Formula That Demystifies 3D Graphics](https://www.youtube.com/watch?v=qjWkNZ0SXfo)
+      - [Одна формула, позволяющая понять 3D-графику](https://habr.com/ru/companies/ruvds/articles/1003014/)
 
 # Pixar
 
