@@ -2,6 +2,9 @@
 
 - XDA / [I built a video editing workflow with nothing but free and open-source tools](https://www.xda-developers.com/built-video-editing-workflow-with-free-open-source-tools/)
 - MIT Technology Review / [Video is now the medium of our lives](https://www.technologyreview.com/2024/08/24/1096621/video-cultural-impact-learning-communication/)
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Hitfilm Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dycXDMb7Miaon4mf3lRDCyF)
 
 # Apps
 

@@ -19,6 +19,11 @@
 
 - [FreeCAD.org](https://www.freecad.org/)  *Your own 3D parametric modeler*
 - CNews / [После 23 лет разработки вышла первая стабильная версия бесплатного «убийцы» AutoCAD](https://www.cnews.ru/news/top/2024-11-20_dostupna_pervaya_v_istorii)  *20 ноября 2024*
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [CAD Tuorials](https://www.youtube.com/playlist?list=PLboXykqtm8dwHnsQ4u-pH6dHClmjSDoEz)
+      - [FreeCAD Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dyLud3GJs914iZuU-L-o_1W)
+      - [CAD 3D](https://www.youtube.com/playlist?list=PLboXykqtm8dy8_bXTRJBY2CF33nRkwjBL)
 
 # Wikipedia
 

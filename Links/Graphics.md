@@ -50,11 +50,6 @@
    - [Explainer Series: What is OpenUSD?](https://aousd.org/blog/explainer-series-what-is-openusd/)
    - [Explainer Series for Developers: What Are OpenUSD Schemas?](https://aousd.org/blog/explainer-series-for-developers-what-are-openusd-schemas/)
 
-# OpenGL
-
-- GitHub
-   - [g-truc/glm: OpenGL Mathematics (GLM)](https://github.com/g-truc/glm)
-
 # Wikipedia
 
 - [Category:Computer graphics data structures](https://en.wikipedia.org/wiki/Category:Computer_graphics_data_structures)
@@ -99,56 +94,6 @@
    - [Scene description language](https://en.wikipedia.org/wiki/Scene_description_language)
 - GitHub
    - [Alembic is an open framework for storing and sharing scene data that includes a C++ library, a file format, and client plugins and applications.](https://github.com/alembic/alembic)
-
-# Blender
-
-- [Blender Documentation](https://docs.blender.org/)
-   - [User Manual](https://docs.blender.org/manual/en/latest/)
-      - [Editors](https://docs.blender.org/manual/en/latest/editors/)
-         - [Timeline](https://docs.blender.org/manual/en/latest/editors/timeline.html)
-      - [Modeling](https://docs.blender.org/manual/en/latest/modeling/index.html)
-         - [Geometry Nodes](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html)
-   - [Python API](https://docs.blender.org/api/current/)
-   - [Developer Wiki](https://wiki.blender.org/wiki/Main_Page)
-- [**Blender 3D: A Beginners 15 Step Exercise Book**](https://blenderzen.com/) by *Thomas Mc Donald*
-- [**Core Blender Development. Understanding the Essential Source Code**](https://link.springer.com/book/10.1007/978-1-4842-6415-7#about) by *Brad E. Hollister* - 244 pages
-- [**3D Game Design with Unreal Engine 4 and Blender** by *Justin Plowman*](https://www.packtpub.com/product/3d-game-design-with-unreal-engine-4-and-blender/9781785881466)
-- [XYZ School / Intro Blender](https://www.school-xyz.com/intro-blender)
-- [agmmnn/awesome-blender: A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.](https://github.com/agmmnn/awesome-blender)
-- [Blender Stack Exchange](https://blender.stackexchange.com/)
-- [**Blender 3D Basics. Beginner's Guide. A quick and easy-to-use guide to create 3D modeling and animation using Blender 2.7**](https://www.packtpub.com/product/blender-3d-basics-beginner-s-guide-second-edition/9781783984909) by *Gordon Fisher* - 526 pages
-- [**3D Scientific Visualization with Blender®**](https://www.cv.nrao.edu/~bkent/blender/) by *Brian R Kent, PhD* - 105 pages
-   - [Presentation](https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/content/3D%20Scientific%20Visualization%20with%20Blender%20by%20Brian%20Kent.pdf)
-- **[Introduction to Blender 3.0. Learn Organic and Architectural Modeling, Lighting, Materials, Painting, Rendering, and Compositing with Blender](https://link.springer.com/book/10.1007/978-1-4842-7954-0)** by *Gianpiero Moioli* - 466 pages
-- **[Squeaky Clean Topology in Blender. Create accurate deformations and optimized geometry for characters and hard surface models](https://www.packtpub.com/product/squeaky-clean-topology-in-blender/9781803244082)** by *Michael Steppig* - 248 pages
-- **[Procedural 3D Modeling Using Geometry Nodes in Blender. Discover the professional usage of geometry nodes and develop a creative approach to a node-based workflow](https://www.packtpub.com/product/procedural-3d-modeling-using-geometry-nodes-in-blender/9781804612552)** by *Siemen Lens* - 282 pages
-- Hackaday / [3D Navigator For Blender](https://hackaday.com/2024/04/04/3d-navigator-for-blender/)
-- YouTube / [Aryan](https://www.youtube.com/@ArijanRace) / [How to Visualize Products in Blender and make Money](https://www.youtube.com/watch?v=kIzI-rg4dIc)
-- 80.lv
-   - [This Blender Sculpting Shortcuts Add-on Is Perfect For Pen Tablets](https://80.lv/articles/this-blender-sculpting-shortcuts-add-on-is-perfect-for-pen-tablets/)  *Get rid of the tedious moving fingers across the keyboard process with Fast Sculpt Assistant, a Blender add-on with a one-key circular menu shortcut featuring various sculpting operations, perfect for pen tablet users.*
-   - [the creation process behind a cute 3D anime witch, showing her head gradually turning from a single quad into a complete stylized head model](https://80.lv/articles/mesmerizing-3d-modeling-timelapse-you-can-watch-on-repeat/)
-   - [Hypnotizing 3D Modeling Time-Lapses by Oniku Nanami](https://80.lv/articles/hypnotizing-3d-modeling-time-lapses-by-oniku-nanami/)
-- Blender on a Nokia
-   - 80.lv / [This Madlad Programmer Managed to Run Blender on a Nokia Phone](https://80.lv/articles/this-madlad-programmer-managed-to-run-blender-on-a-nokia-phone/)
-   - LinkedIn / [Blender on a NOKIA](https://www.linkedin.com/posts/hitmarker_blender-on-a-nokia-with-blendersito-by-activity-7208822011882520576-iMul/)
-
-## Simulation
-
-- **[Bounce Tumble, and Splash! Simulating the Physical World with Blender 3D](https://www.wiley.com/en-us/Bounce%2C+Tumble%2C+and+Splash%21%3A+Simulating+the+Physical+World+with+Blender+3D-p-9780470192801)** by *Tony Mullen* - 400 pages
-- **[Learn Blender Simulations the Right Way](https://www.packtpub.com/product/learn-blender-simulations-the-right-way/9781803234151)** by *Stephen Pearson* - 368 pages
-
-## Scripting
-
-- [**The Blender Python API: Precision 3D Modeling and Add-on Development**](https://link.springer.com/book/10.1007/978-1-4842-2802-9#about) by *Chris Conlan* - 138 pages
-- **[Python Scripting in Blender](https://www.packtpub.com/product/python-scripting-in-blender/9781803234229)** by *Paolo Acampora* - 360 pages
-- Udemy / [Python Scripting in Blender 3x with Practical Projects](https://www.udemy.com/course/python-scripting-in-blender-with-practical-projects/)
-- [njanakiev/blender-scripting](https://github.com/njanakiev/blender-scripting)  *collection of simple to more involved examples to scripting in Blender with Python.*
-
-# Maya
-
-- Понимая MAYA (С. Цыпцын)
-- **[Beginning VFX with Autodesk Maya. Create Industry-Standard Visual Effects from Scratch](https://www.oreilly.com/library/view/beginning-vfx-with/9781484278574/)** by *Abhishek Kumar* - 400 pages
-- [Maya Math · A series of videos covering the basics of vector and matrix math and how we can use this in Maya.](https://saihtam.com/posts/maya-math/)
 
 # Autodesk 3dsMax
 
@@ -198,6 +143,9 @@
 ## Three.js
 
 - freeCodeCamp.org / [Learn Three.js By Building Five Projects](https://www.freecodecamp.org/news/learn-threejs-by-building-five-projects/)  *create the renderer, load & apply textures, work with wireframe geometries*
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Web 3D](https://www.youtube.com/playlist?list=PLboXykqtm8dzRtT4rrnQIawjq2R1HwRw9)
 
 ## Ray Tracing
 
