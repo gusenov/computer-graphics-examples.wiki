@@ -50,3 +50,4 @@
 - [ferdous-alam/GenCAD](https://github.com/ferdous-alam/GenCAD)
    - CNews / [Про AutoCAD можно забыть. Создана нейросеть на замену всем САПР – она строит модели по фотографии. Видео](https://www.cnews.ru/news/top/2025-07-22_pro_autocad_mozhno_zabytsozdana)
    - 4PDA / [Нейросеть GenCAD превращает картинки в CAD-модели](https://4pda.to/2025/07/22/444809/nejroset_gencad_prevraschaet_kartinki_v_cad_modeli/)
+- CNews / [Open CAD Studio](https://www.cnews.ru/news/top/2026-10-09_v_otkrytom_dostupe_na_github)
